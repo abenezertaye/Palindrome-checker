@@ -1,0 +1,93 @@
+body{
+  background-color:crimson;
+  margin:5%;
+}
+h1{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 40px;
+  color:white;
+  text-align:center;
+}
+#container{
+  background-color: rgb(240, 217, 9);
+  color:rgb(43, 40, 40);
+  width:450px;
+  height:200px;
+  border-radius:4px;
+  box-shadow: 15px 15px 3px 0px rgb(18, 17, 17);
+  margin:auto;
+  margin-bottom:10px;
+  display:block;
+}
+.input-check{
+  display: flex;
+}
+.tip{
+  display:block;
+  background-color: rgb(42, 144, 160);
+  color:white;
+  width:450px;
+  height:150px;
+  border-radius:4px;
+  margin-top: 30px;
+  margin-right:auto;
+  margin-left:auto;
+  font-size: 18px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.t1{
+  margin-top:4px;
+  padding-left:10px;
+  padding-top:5px;
+}
+.text{
+  padding-top:30px;
+  font-size:20px;
+  font-weight:500;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  margin-left:10%;
+}
+#text-input{
+  background-color: rgb(229, 221, 221);
+  height: 30px;
+  width:300px;
+  border:none;
+  border-radius:2px;
+  border-bottom:3px solid lightskyblue;
+  padding-left:10px;
+  margin-left:10%;
+  margin-right: 4px;
+  font-size:18px;
+  transition:background-color 0.25s;
+}
+#text-input:focus{
+  background-color:white;
+  border:2px solid lightskyblue;
+  border-bottom:3px solid lightskyblue;
+  outline:none;
+}
+#check-btn{
+  width:60px;
+  height:33px;
+  background-color:darkgoldenrod;
+  color:rgb(241, 240, 240);
+  border:none;
+  border-radius:4px;
+  font-size: 15px;
+  transition:background-color 0.25s;
+  cursor:pointer;
+}
+#check-btn:hover{
+  background-color:white;
+  color:darkgoldenrod;
+}
+#check-btn:active{
+  background-color:darkgoldenrod;
+  color:white;
+}
+#result{
+  margin-top:10px;
+  font-size:20px;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  text-align:center;
+}
